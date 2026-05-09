@@ -7,23 +7,23 @@ export default function AboutSection() {
         <div className="space-y-6">
           <div>
             <h2 className="text-4xl sm:text-5xl font-bold text-foreground mb-2">
-              Hi, I&apos;m experimenting
+              Hi, I&apos;m  Alfan
             </h2>
             <p className="text-lg text-primary font-semibold">
-              Building AI tools with Vibe Code
+              AI Solopreneur · Builder · Bali, Indonesia
             </p>
           </div>
-          
+
           <p className="text-foreground/70 leading-relaxed text-lg">
-            I&apos;m passionate about exploring the intersection of AI, design, and code. Through experimentation with Vibe Code, I&apos;m creating a collection of AI-powered tools and applications that push the boundaries of what&apos;s possible in web development.
+            I build AI-powered tools, bots, and automation systems — from crypto trading bots and YouTube automation to music generation and affiliate marketing. I work across Python, Next.js, and no-code platforms to ship fast and experiment often.
           </p>
-          
+
           <p className="text-foreground/70 leading-relaxed text-lg">
-            Each tool in this portfolio represents a different experiment, exploring various AI capabilities, from trading automation to creative applications. My goal is to showcase innovative solutions and share my learning journey.
+            This library is a curated collection of the AI tools I use and recommend — spanning music production, trading, content creation, coding, and more. Built for builders who move fast.
           </p>
-          
+
           <div className="flex flex-wrap gap-3 pt-4">
-            {['AI', 'Web Dev', 'Experimentation', 'Trading', 'Automation'].map((tag) => (
+            {['AI Automation', 'Crypto Trading', 'Music Production', 'Python Bots', 'Content Creation'].map((tag) => (
               <span
                 key={tag}
                 className="px-4 py-2 bg-secondary text-secondary-foreground rounded-full text-sm font-medium"
@@ -33,23 +33,23 @@ export default function AboutSection() {
             ))}
           </div>
         </div>
-        
+
         <div className="bg-gradient-to-br from-primary/10 to-accent/10 rounded-2xl p-8 sm:p-12 border border-border/50">
           <div className="space-y-4">
             <div className="h-40 bg-primary/5 rounded-lg flex items-center justify-center">
               <div className="text-center">
-                <p className="text-3xl font-bold text-primary">10+</p>
-                <p className="text-foreground/60 text-sm mt-2">AI Experiments</p>
+                <p className="text-3xl font-bold text-primary">50+</p>
+                <p className="text-foreground/60 text-sm mt-2">AI Tools Curated</p>
               </div>
             </div>
             <div className="grid grid-cols-2 gap-4">
               <div className="bg-card p-4 rounded-lg border border-border/50 text-center">
-                <p className="text-2xl font-bold text-accent">2026</p>
-                <p className="text-foreground/60 text-xs mt-1">Year Started</p>
+                <p className="text-2xl font-bold text-accent">5+</p>
+                <p className="text-foreground/60 text-xs mt-1">Income Streams</p>
               </div>
               <div className="bg-card p-4 rounded-lg border border-border/50 text-center">
                 <p className="text-2xl font-bold text-primary">100%</p>
-                <p className="text-foreground/60 text-xs mt-1">Experimental</p>
+                <p className="text-foreground/60 text-xs mt-1">AI-Powered</p>
               </div>
             </div>
           </div>
